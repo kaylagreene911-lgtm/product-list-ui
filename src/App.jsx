@@ -1,3 +1,4 @@
+import { ProductList } from "./components/ProductList";
 const products = [
   {
     id: 1,
@@ -48,7 +49,7 @@ function App() {
     <div className="app">
       <h1>Kayla's Plant Shop</h1>
       <p>Live, Healthy, Plants.</p>
-      <p>Loaded {products.length} products.</p>
+      <ProductList products={products} />
     </div>
   );
 }
