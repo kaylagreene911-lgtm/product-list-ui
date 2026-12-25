@@ -1,10 +1,12 @@
-function ProductCard({ name, price, inStock }) {
+export function ProductCard({ name, price, category, inStock }) {
   return (
-    <li>
-      {name} - ${price}{" "}
-      {inStock ? "(In stock)" : "(Out of stock)"}
-    </li>
+    <article className="product-card">
+      <span className="product-category">{category}</span>
+      <h2 className="product-name">{name}</h2>
+      <p className="product-price">${price.toFixed(2)}</p>
+      <p className={inStock ? "status in-stock" : "status out-of-stock"}>
+        {inStock ? "In stock" : "Out of stock"}
+      </p>
+    </article>
   );
 }
-
-export default ProductCard;
